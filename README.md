@@ -16,7 +16,7 @@ A data auditing and dashboard reconstruction project completed for the **DSN (Da
 ---
 
 ### 2. Audited & Rebuilt Dashboard (Power BI)
-![Audited DSN Sales Dashboard](<DSN Sales Dashboard_2.jpg>)
+![Audited DSN Sales Dashboard](<DSN Sales Dashboard.jpg>)
 
 **What changed after Power Query cleaning & validation:**
 - **Accurate financials:** **₦46.68M** revenue, **₦14.59M** profit, **₦32.09M** COGS, **420** orders, **179** customers, and **8.57%** overall return rate.
